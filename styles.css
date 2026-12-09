@@ -172,3 +172,15 @@
 .faq-item p{margin:0;padding:0 20px 18px;font-size:15px;line-height:1.65;color:#bbd1ed}
 .faq-item p a{color:#4fd8ff;text-decoration:underline}
 @media(max-width:700px){.faq{padding:42px 0 46px}.faq-item summary{font-size:15px}}
+
+/* Dev18: SEO - hidden-but-readable heading text, link to the communities page, communities page extras */
+.visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.why-more{text-align:center;margin:28px 0 0;font-size:16px}
+.why-more a{color:#4fd8ff;text-decoration:underline}
+.why-more a:hover{color:#8fe9ff}
+.legal .page-cta{display:flex;gap:15px;flex-wrap:wrap;margin:26px 0 8px}
+.legal .page-cta a{text-decoration:none;color:#fff}
+.legal .page-cta .play-badge img{height:53px;width:auto}
+.legal figure{margin:22px 0}
+.legal figure img{display:block;width:100%;height:auto;border:1px solid #28445f;border-radius:6px}
+.legal figcaption{font-size:13px;color:#8fabcc;margin-top:8px}
