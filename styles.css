@@ -184,3 +184,20 @@
 .legal figure{margin:22px 0}
 .legal figure img{display:block;width:100%;height:auto;border:1px solid #28445f;border-radius:6px}
 .legal figcaption{font-size:13px;color:#8fabcc;margin-top:8px}
+.why-grid .why-link{color:#4fd8ff;text-decoration:underline;white-space:nowrap}
+.why-grid .why-link:hover{color:#8fe9ff}
+
+/* Dev19: 404 page */
+.notfound{min-height:calc(100vh - 72px - 150px);display:grid;place-items:center;text-align:center;padding:56px 0 64px;background:radial-gradient(ellipse at 50% 35%,#0c2a4a 0%,#041120 65%)}
+.notfound-inner{max-width:640px}
+.notfound-bird{width:180px;height:auto;margin:0 auto 6px;display:block;animation:nf-bob 3.2s ease-in-out infinite}
+.notfound .notfound-code{font-size:clamp(64px,14vw,120px);font-weight:800;letter-spacing:.12em;line-height:1;margin:0;background:linear-gradient(180deg,#4fd8ff,#098bfb);-webkit-background-clip:text;background-clip:text;color:transparent}
+.notfound h1{font-size:clamp(24px,4vw,34px);margin:10px 0 12px}
+.notfound p{color:#bbd1ed;font-size:17px;line-height:1.6;margin:0 0 10px}
+.notfound .quip{color:#8fabcc;font-style:italic;font-size:15px;min-height:1.6em}
+.notfound .buttons{justify-content:center;margin:26px 0 22px}
+.notfound-links{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;font-size:14px}
+.notfound-links a{color:#4fd8ff;text-decoration:underline}
+@keyframes nf-bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-10px) rotate(3deg)}}
+@media(prefers-reduced-motion:reduce){.notfound-bird{animation:none}}
+@media(max-width:700px){.notfound .buttons{grid-template-columns:1fr}}
