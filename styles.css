@@ -201,12 +201,14 @@
 @keyframes nf-bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-10px) rotate(3deg)}}
 @media(prefers-reduced-motion:reduce){.notfound-bird{animation:none}}
 @media(max-width:700px){.notfound .buttons{grid-template-columns:1fr}}
-.caw-jaw,.caw-mouth{transform-box:view-box;transform-origin:650px 545px}
+.caw-jaw{transform-box:view-box;transform-origin:650px 545px}
 .caw-jaw{animation:caw-jaw 3.2s ease-in-out infinite}
-.caw-mouth{animation:caw-mouth 3.2s ease-in-out infinite}
+.head-open{opacity:0;animation:caw-open 3.2s step-end infinite}
+.head-closed{animation:caw-closed 3.2s step-end infinite}
 .caw-bubble{opacity:0;transform-box:view-box;transform-origin:1150px 460px;animation:caw-bubble 3.2s ease-in-out infinite}
 .caw-bubble text{font:800 120px system-ui,-apple-system,"Segoe UI",sans-serif;fill:#4fd8ff;letter-spacing:4px}
 @keyframes caw-jaw{0%,8%{transform:rotate(0)}13%,24%{transform:rotate(20deg)}30%,100%{transform:rotate(0)}}
-@keyframes caw-mouth{0%,12%{opacity:0}12.8%,24%{opacity:1}24.6%,100%{opacity:0}}
+@keyframes caw-open{0%{opacity:0}8%{opacity:1}30%{opacity:0}}
+@keyframes caw-closed{0%{opacity:1}8%{opacity:0}30%{opacity:1}}
 @keyframes caw-bubble{0%,9%{opacity:0;transform:scale(.6) rotate(-8deg)}14%{opacity:1;transform:scale(1.1) rotate(4deg)}24%{opacity:1;transform:scale(1) rotate(0)}32%,100%{opacity:0;transform:scale(.9)}}
-@media(prefers-reduced-motion:reduce){.caw-jaw,.caw-mouth,.caw-bubble{animation:none}.caw-mouth{opacity:0}}
+@media(prefers-reduced-motion:reduce){.caw-jaw,.caw-bubble,.head-open,.head-closed{animation:none}.head-open{opacity:0}}
